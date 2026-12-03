@@ -63,6 +63,8 @@
 * [Firecrawl Alexandria Finance](https://alexandria.firecrawl.dev/categories/finance?utm_source=awesome-quant&utm_medium=integration) - 面向 AI Agent 的金融与经济数据，用同一个 Firecrawl API Key 即可调用 SEC EDGAR（公司档案、申报文件、XBRL 财务数据、13F 持仓、内部人交易）、FRED 宏观经济时间序列、Fiscal.ai 公司基本面与财报电话会议实录等数据源，支持 REST API、MCP 服务器和 CLI 接入。需 API Key，提供免费及付费套餐。[文档](https://docs.firecrawl.dev/features/alexandria?utm_source=awesome-quant&utm_medium=integration)
 * [PinnFeed](https://pinnfeed.io/?utm_source=github.com&utm_medium=referral&utm_campaign=directory-202611) - 实时 Pinnacle 赔率 API：通过 WebSocket 推送标准化的赛前与滚球赔率变动，也可用 REST 轮询；提供去水公平赔率（fair、fairProb、margin）和收盘线历史，覆盖独赢/1X2、让球和大小球，以及托管 MCP 服务器。提供免费套餐（REST，延迟 30 秒），付费套餐 $49/月起，WebSocket 套餐有 3 天试用。[文档](https://pinnfeed.io/docs) | [MCP](https://github.com/pinnfeed/pinnfeed-mcp)
 
+* [Level Financial Benchmarks & Trade Economy Index](https://levelcfo.com/benchmarks/) - 开源美国商业地产（908万栋建筑）、24.1万份市政施工许可及多行业财务与软件基准数据集（[GitHub](https://github.com/levelcfo/smb-financial-benchmarks) | [TradesIndex](https://tradesindex.org)）。
+
 ## 数据库
 
 * [manahl/arctic: High performance datastore for time series and tick data](https://github.com/man-group/arctic) - 基于mongodb和python的高性能时间序列和tick数据存储
