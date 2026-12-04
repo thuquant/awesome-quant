@@ -131,6 +131,7 @@
 * [stock-daily-analyzer](https://github.com/oliverran/stock-daily-analyzer) - Python A 股研究与日频回测工具，附固定合成数据的可复现离线演示，无需 API Key；仅供学习和研究，不提供自动下单功能。
 * [AlphaSift](https://github.com/ZhuLinsen/alphasift) - Python 多市场量化选股与公开验真系统（A股/美/港/日/韩/台/印 7 市场、12 套 YAML 策略、250 日 5,577 股 Walk-Forward 情绪×套牢盘样本外审计、可选 AI 公告排雷代码级封顶与 STDIO MCP），纯规则模式零 API Key，附每日公开 `next_open` 纸面战绩看板；仅供研究，不提供自动下单功能。
 * [SmartMoney-Cub](https://github.com/myc0576/SmartMoney-Cub) - 本地优先的只读交易日志与复盘工具，冻结时点运行记录与证据包，支持确定性重放和哈希校验，附 240 例离线金融评测（`finance-jev-v1`）。只读边界（`READ_ONLY_NO_ORDER_NO_CANCEL_NO_TRADE`）：不选股、不下单、不撤单、不执行交易、不提供投资建议。
+* [LumiBot](https://github.com/Lumiwealth/lumibot) - 开源 Python 回测与实盘交易框架，同一份策略代码可用于回测和实盘，内置 AI Agent 运行时，支持 Alpaca、Interactive Brokers、Tradier、Schwab 等 12 家券商，覆盖股票、期权、期货、外汇、加密货币和预测市场
 
 ## 交易API
 * [上海期货信息技术有限公司CTP API](http://www.sfit.com.cn/5_2_DocumentDown.htm) - 期货交易所提供的API
