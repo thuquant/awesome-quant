@@ -258,6 +258,7 @@
 * 优矿量化实验室  - 微信公众号
 * Ricequant   - 微信公众号
 * 鲁明量化全视角 - 微信公众号
+* [Fear & Greed Index Bot](https://discord.com/oauth2/authorize?client_id=1125794469829169253&scope=bot+applications.commands&permissions=67127296) - 免费 Discord 机器人，在服务器成员列表中实时显示加密货币恐惧与贪婪指数（数据来自 alternative.me），并可用斜杠命令查看当日数值和最近 30 天的历史。
 
 
 ## 政策
