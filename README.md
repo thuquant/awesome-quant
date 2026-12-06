@@ -62,6 +62,7 @@
 * [NeuPortal Forecast Ledger](https://neuportal.ai/experiment) - AI 模型对 Polymarket 问题的公开预测记录（7,400+ 条），每条附带预测时的市场价格，经 SHA-256 哈希并通过 OpenTimestamps 写入比特币时间戳，市场结算后按 Brier 分数评分；目前市场的 Brier 分数优于模型。数据免费，CC BY 4.0。[GitHub](https://github.com/neuportalai-ui/experiment-proofs) | [Zenodo](https://doi.org/10.5281/zenodo.24051884)
 * [Firecrawl Alexandria Finance](https://alexandria.firecrawl.dev/categories/finance?utm_source=awesome-quant&utm_medium=integration) - 面向 AI Agent 的金融与经济数据，用同一个 Firecrawl API Key 即可调用 SEC EDGAR（公司档案、申报文件、XBRL 财务数据、13F 持仓、内部人交易）、FRED 宏观经济时间序列、Fiscal.ai 公司基本面与财报电话会议实录等数据源，支持 REST API、MCP 服务器和 CLI 接入。需 API Key，提供免费及付费套餐。[文档](https://docs.firecrawl.dev/features/alexandria?utm_source=awesome-quant&utm_medium=integration)
 * [PinnFeed](https://pinnfeed.io/?utm_source=github.com&utm_medium=referral&utm_campaign=directory-202611) - 实时 Pinnacle 赔率 API：通过 WebSocket 推送标准化的赛前与滚球赔率变动，也可用 REST 轮询；提供去水公平赔率（fair、fairProb、margin）和收盘线历史，覆盖独赢/1X2、让球和大小球，以及托管 MCP 服务器。提供免费套餐（REST，延迟 30 秒），付费套餐 $49/月起，WebSocket 套餐有 3 天试用。[文档](https://pinnfeed.io/docs) | [MCP](https://github.com/pinnfeed/pinnfeed-mcp)
+* [GlobalVisions Agent Data](https://globalvisions.it/agent-data) - 面向量化与 AI Agent 的实时另类与监管数据源：提供 Polymarket 预测市场价差与错价扫描、DeFi 风险调整收益与漏洞情报、SEC EDGAR 企业与内部人申报、全球央行外汇与美债收益率以及美国联邦公报监管预警，支持 REST API、MCP 服务器和 Python CLI。提供免费匿名预览端点，付费微额组合包 €0.99 起（支持 Stripe 与 HTTP 402）。[MCP](https://github.com/lrnzsp/globalvisions-agent-data-mcp) | [CLI](https://github.com/lrnzsp/globalvisions-data-cli)
 
 ## 数据库
 
