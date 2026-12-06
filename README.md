@@ -24,6 +24,7 @@
 *  [其他Quant资源索引](#其他quant资源索引)
 
 ## 数据源
+* [AssetFeed](https://assetfeed.com/mcp?utm_source=thuquant-awesome-quant&utm_medium=listing) - 面向加密货币和股票的市场数据托管 MCP 服务器，支持 OAuth 或 API Key；另提供金融帖子分类 API，返回内容类型、推广类型、资产类别、事件类型、方向和实体。[分类 API](https://assetfeed.com/models/classifier/api?utm_source=thuquant-awesome-quant&utm_medium=listing) | [GitHub](https://github.com/assetfeed/assetfeed-mcp)
 * [TuShare](http://tushare.org/)  - 中文财经数据接口包
 * [Quandl](https://www.quandl.com/) - 国际金融和经济数据
 * [Wind资讯-经济数据库](http://www.wind.com.cn/NewSite/edb.html) - 收费
