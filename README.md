@@ -133,6 +133,7 @@
 * [SmartMoney-Cub](https://github.com/myc0576/SmartMoney-Cub) - 本地优先的只读交易日志与复盘工具，冻结时点运行记录与证据包，支持确定性重放和哈希校验，附 240 例离线金融评测（`finance-jev-v1`）。只读边界（`READ_ONLY_NO_ORDER_NO_CANCEL_NO_TRADE`）：不选股、不下单、不撤单、不执行交易、不提供投资建议。
 * [LumiBot](https://github.com/Lumiwealth/lumibot) - 开源 Python 回测与实盘交易框架，同一份策略代码可用于回测和实盘，内置 AI Agent 运行时，支持 Alpaca、Interactive Brokers、Tradier、Schwab 等 12 家券商，覆盖股票、期权、期货、外汇、加密货币和预测市场
 * [Blave Agent](https://github.com/Blave-TW/blave-agent) - 开源（Apache-2.0）macOS 桌面量化工作台：接入自己的 Claude Code 或 Codex，由 agent 编写策略、回测并可实盘运行；回测默认做蒙特卡洛置换检验（MCPT），并有参数平台扫描与 walk-forward；支持 Binance、OKX、BingX、Gate.io、Bybit 与模拟交易，桌面版免费使用 TWSE/TPEx 台股日线与 Binance/BingX 公开 K 线
+* [Fera Terra](https://github.com/FeraTerra/hyperliquid-backtest-sim) - 基于 C++23 L3 价格-时间优先（FIFO）撮合引擎的 Polymarket 与 Hyperliquid 本地订单簿回测及撤单延迟仿真工具（`pip install feraterra`），支持 Tardis 与 Hyperliquid S3 历史盘口重放及 1s/5s Markout 逆向选择归因
 
 ## 交易API
 * [上海期货信息技术有限公司CTP API](http://www.sfit.com.cn/5_2_DocumentDown.htm) - 期货交易所提供的API
