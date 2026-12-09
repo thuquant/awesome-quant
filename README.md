@@ -62,6 +62,7 @@
 * [NeuPortal Forecast Ledger](https://neuportal.ai/experiment) - AI 模型对 Polymarket 问题的公开预测记录（7,400+ 条），每条附带预测时的市场价格，经 SHA-256 哈希并通过 OpenTimestamps 写入比特币时间戳，市场结算后按 Brier 分数评分；目前市场的 Brier 分数优于模型。数据免费，CC BY 4.0。[GitHub](https://github.com/neuportalai-ui/experiment-proofs) | [Zenodo](https://doi.org/10.5281/zenodo.24051884)
 * [Firecrawl Alexandria Finance](https://alexandria.firecrawl.dev/categories/finance?utm_source=awesome-quant&utm_medium=integration) - 面向 AI Agent 的金融与经济数据，用同一个 Firecrawl API Key 即可调用 SEC EDGAR（公司档案、申报文件、XBRL 财务数据、13F 持仓、内部人交易）、FRED 宏观经济时间序列、Fiscal.ai 公司基本面与财报电话会议实录等数据源，支持 REST API、MCP 服务器和 CLI 接入。需 API Key，提供免费及付费套餐。[文档](https://docs.firecrawl.dev/features/alexandria?utm_source=awesome-quant&utm_medium=integration)
 * [PinnFeed](https://pinnfeed.io/?utm_source=github.com&utm_medium=referral&utm_campaign=directory-202611) - 实时 Pinnacle 赔率 API：通过 WebSocket 推送标准化的赛前与滚球赔率变动，也可用 REST 轮询；提供去水公平赔率（fair、fairProb、margin）和收盘线历史，覆盖独赢/1X2、让球和大小球，以及托管 MCP 服务器。提供免费套餐（REST，延迟 30 秒），付费套餐 $49/月起，WebSocket 套餐有 3 天试用。[文档](https://pinnfeed.io/docs) | [MCP](https://github.com/pinnfeed/pinnfeed-mcp)
+* [AssetFeed](https://assetfeed.com/mcp?utm_source=thuquant-awesome-quant&utm_medium=listing) - 提供加密货币和股票市场数据的远程托管 MCP 服务器，可用 OAuth 登录或 API Key 接入；另有金融帖子分类 API，返回内容类型、推广类型、资产类别、事件类型、方向和实体。[分类 API](https://assetfeed.com/models/classifier/api?utm_source=thuquant-awesome-quant&utm_medium=listing) | [GitHub](https://github.com/assetfeed/assetfeed-mcp)
 * [FinHot](https://finhot.wangdada8208.xyz/) - 中英双语财经新闻与市场情报 API，聚焦中国及全球宏观/市场热点聚类、事件时间线和日报/周报，不提供行情报价；匿名只读 REST、RSS 与远程 MCP，免费无需 API Key。[GitHub](https://github.com/wangdada8208/finhot-mcp) | [文档](https://finhot.wangdada8208.xyz/en/agent) | [OpenAPI](https://finhot.wangdada8208.xyz/openapi-v1.json)
 
 ## 数据库
@@ -132,6 +133,8 @@
 * [stock-daily-analyzer](https://github.com/oliverran/stock-daily-analyzer) - Python A 股研究与日频回测工具，附固定合成数据的可复现离线演示，无需 API Key；仅供学习和研究，不提供自动下单功能。
 * [AlphaSift](https://github.com/ZhuLinsen/alphasift) - Python 多市场量化选股与公开验真系统（A股/美/港/日/韩/台/印 7 市场、12 套 YAML 策略、250 日 5,577 股 Walk-Forward 情绪×套牢盘样本外审计、可选 AI 公告排雷代码级封顶与 STDIO MCP），纯规则模式零 API Key，附每日公开 `next_open` 纸面战绩看板；仅供研究，不提供自动下单功能。
 * [SmartMoney-Cub](https://github.com/myc0576/SmartMoney-Cub) - 本地优先的只读交易日志与复盘工具，冻结时点运行记录与证据包，支持确定性重放和哈希校验，附 240 例离线金融评测（`finance-jev-v1`）。只读边界（`READ_ONLY_NO_ORDER_NO_CANCEL_NO_TRADE`）：不选股、不下单、不撤单、不执行交易、不提供投资建议。
+* [LumiBot](https://github.com/Lumiwealth/lumibot) - 开源 Python 回测与实盘交易框架，同一份策略代码可用于回测和实盘，内置 AI Agent 运行时，支持 Alpaca、Interactive Brokers、Tradier、Schwab 等 12 家券商，覆盖股票、期权、期货、外汇、加密货币和预测市场
+* [Blave Agent](https://github.com/Blave-TW/blave-agent) - 开源（Apache-2.0）macOS 桌面量化工作台：接入自己的 Claude Code 或 Codex，由 agent 编写策略、回测并可实盘运行；回测默认做蒙特卡洛置换检验（MCPT），并有参数平台扫描与 walk-forward；支持 Binance、OKX、BingX、Gate.io、Bybit 与模拟交易，桌面版免费使用 TWSE/TPEx 台股日线与 Binance/BingX 公开 K 线
 
 ## 交易API
 * [上海期货信息技术有限公司CTP API](http://www.sfit.com.cn/5_2_DocumentDown.htm) - 期货交易所提供的API
