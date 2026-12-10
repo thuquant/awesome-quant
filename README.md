@@ -143,6 +143,7 @@
 * [easytrader](https://github.com/shidenggui/easytrader) - 提供券商华泰/佣金宝/银河/广发/雪球的基金、股票自动程序化交易，量化交易组件
 * [策略易](http://www.iguuu.com/e)（[SDK](https://github.com/sinall/StrategyEase-Python-SDK)）  - 管理交易客户端，提供基于 HTTP 协议的 RESTFul API；各大在线量化交易平台策略自动化解决方案
 * [IB API | Interactive Brokers](https://www.interactivebrokers.com.hk/cn/index.php?f=5234&ns=T) - 盈透证券的交易API
+* [Boxline (IBKR Box Spread CLI & MCP)](https://github.com/vuto-ai/boxline-ibkr) - 开源 MIT 盈透证券 (IBKR) IB Gateway / TWS `ib_async` 工具与远程 MCP 服务，实时接入美联储 NY Fed SOFR、欧洲央行 ECB ESTR 与美债收益率曲线，支持 SPX / ESTX50 四腿箱式期权组合定价及只读 `whatIfOrder` 保证金试算。
 * [FutunnOpen/py-futu-api](https://github.com/FutunnOpen/py-futu-api) - 富途量化平台 API（原 futuquant）
 * [Siebly](https://siebly.io/) - 开源 JavaScript/TypeScript 加密货币交易所 SDK（MIT），覆盖 Binance、Bybit、OKX、Gate、Bitget、KuCoin、Coinbase、Kraken、HTX 和 Hyperliquid 的 REST 与 WebSocket API。[文档](https://sieblyio.github.io/docs/) | [GitHub](https://github.com/sieblyio)
 * [ThsFund-Skill](https://github.com/Hithink-Tech-Org/ThsFund-Skill) - 同花顺爱基金官方开源场外基金交易 Agent Skill & Python CLI（支持持仓查询、钱包 0 折申购、赎回与撤单，含人工二次确认与 7 天赎回费风控）
