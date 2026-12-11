@@ -106,7 +106,7 @@
 * [CacheCarti/Crypto-Strategies: 748个加密货币量化策略开源库，附逐阶段验证报告卡](https://github.com/CacheCarti/Crypto-Strategies)
 
 ### 因子研究
-* [AlphaKiln](https://github.com/GSX-Eis/alphakiln) - 本地优先的 Python 因子研究工具，覆盖因子挖掘、评测（前视拦截、Holm/BH 多重检验校正）、多因子合成和 VectorBT 回测，结果存于 DuckDB，提供 JSON CLI 与 stdio MCP 服务；Apache-2.0。
+* [AlphaKiln](https://github.com/GSX-Eis/alphakiln) - AI Native 的全链路多因子量化研究框架，一条流程覆盖因子挖掘、评测（前视拦截、Holm/BH 多重检验校正）、多因子合成和 VectorBT 本地回测，AI Agent 可通过 JSON CLI 与 stdio MCP 服务驱动全流程，结果存于 DuckDB；Apache-2.0。
 
 ## 回测
 * [Zipline](https://github.com/quantopian/zipline) - 一个Python的回测框架
