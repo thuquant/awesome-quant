@@ -148,6 +148,8 @@
 * [ThsFund-Skill](https://github.com/Hithink-Tech-Org/ThsFund-Skill) - 同花顺爱基金官方开源场外基金交易 Agent Skill & Python CLI（支持持仓查询、钱包 0 折申购、赎回与撤单，含人工二次确认与 7 天赎回费风控）
 
 
+* [OursMeme](https://ours.meme/en/agent) - BNB Chain（当前为测试网）去中心化永续合约量化交易 OpenAPI 3.1 与远程 MCP 接口，覆盖 BTC、ETH、SOL、HYPE 及 7x24 小时黄金 XAU、白银 XAG 等 11 大 Pyth 实时标的，采用 0.02% 多空平衡 / 0.035% 常规超低费率与 0 盈利减记，支持全员 LP 0 锁仓与 SubaccountRouter 免交私钥自动化执行。[Agent 文档](https://ours.meme/agent.md) | [GitHub](https://github.com/muranwirebaugh-cmyk/ours-mcp)
+
 ## 编程
 
 ### Python
