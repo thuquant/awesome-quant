@@ -152,6 +152,7 @@
 
 ### Python
 #### 安装
+* [quant-backtest-guard](https://github.com/Tomsabay/quant-backtest-guard) - 零依赖 Python AST 量化回测防未来函数静态体检工具 & Agent Skill，20ms 拦截 `shift(-k)`/`bfill`/全样本归一化泄露、A 股涨跌停与 T+1 缺失、零手续费滑点及幸存者偏差，支持 pandas / Backtrader / 聚宽 / QMT / AKShare，MIT 开源。
 * [Anaconda](https://www.continuum.io/downloads) - 推荐通过[清华大学镜像 ](https://mirrors.tuna.tsinghua.edu.cn/help/anaconda/)下载安装
 * [Python Extension Packages for Windows - Christoph Gohlke](http://www.lfd.uci.edu/~gohlke/pythonlibs/) - Windows用户从这里可以下载许多python库的预编译包
 
