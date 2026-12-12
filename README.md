@@ -209,6 +209,7 @@
 * [QuantLibAAD](https://github.com/auto-differentiation/QuantLibAAD) - QuantLib 与 XAD 自动微分结合，一次伴随计算得到全部风险敏感度
 * [libtrading/libtrading: Libtrading, an ultra low-latency trading connectivity library for C and C++.](https://github.com/libtrading/libtrading)
 * [NexusFix](https://github.com/SilverstreamsAI/NexusFix) - C++23 高性能 FIX 协议引擎，零拷贝解析 + SIMD 加速，解析 ExecutionReport ~246ns（QuickFIX ~730ns）
+* [raikiri](https://github.com/TeachPenguinsFly/raikiri) - C++23 开源加密货币交易框架：一个接口接入 43 家交易所的行情（现货、永续、期权），通过共享内存读取，支持模拟盘交易，附带合并订单簿的 Web 终端
 
 ### Julia
 #### 教程
