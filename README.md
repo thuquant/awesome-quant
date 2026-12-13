@@ -63,6 +63,7 @@
 * [Firecrawl Alexandria Finance](https://alexandria.firecrawl.dev/categories/finance?utm_source=awesome-quant&utm_medium=integration) - 面向 AI Agent 的金融与经济数据，用同一个 Firecrawl API Key 即可调用 SEC EDGAR（公司档案、申报文件、XBRL 财务数据、13F 持仓、内部人交易）、FRED 宏观经济时间序列、Fiscal.ai 公司基本面与财报电话会议实录等数据源，支持 REST API、MCP 服务器和 CLI 接入。需 API Key，提供免费及付费套餐。[文档](https://docs.firecrawl.dev/features/alexandria?utm_source=awesome-quant&utm_medium=integration)
 * [PinnFeed](https://pinnfeed.io/?utm_source=github.com&utm_medium=referral&utm_campaign=directory-202611) - 实时 Pinnacle 赔率 API：通过 WebSocket 推送标准化的赛前与滚球赔率变动，也可用 REST 轮询；提供去水公平赔率（fair、fairProb、margin）和收盘线历史，覆盖独赢/1X2、让球和大小球，以及托管 MCP 服务器。提供免费套餐（REST，延迟 30 秒），付费套餐 $49/月起，WebSocket 套餐有 3 天试用。[文档](https://pinnfeed.io/docs) | [MCP](https://github.com/pinnfeed/pinnfeed-mcp)
 * [AssetFeed](https://assetfeed.com/mcp?utm_source=thuquant-awesome-quant&utm_medium=listing) - 提供加密货币和股票市场数据的远程托管 MCP 服务器，可用 OAuth 登录或 API Key 接入；另有金融帖子分类 API，返回内容类型、推广类型、资产类别、事件类型、方向和实体。[分类 API](https://assetfeed.com/models/classifier/api?utm_source=thuquant-awesome-quant&utm_medium=listing) | [GitHub](https://github.com/assetfeed/assetfeed-mcp)
+* [Digital Oracle](https://github.com/komako-workshop/digital-oracle) - 开源跨市场金融信号与预测市场数据源库（MIT，纯 Python 标准库，全部 24 路免费零 API Key）：覆盖 Polymarket/Kalshi 赔率及历史价格、FRED 信用利差与通胀预期、美债曲线与拍卖、NY Fed 流动性（SOFR/ON RRP/SRF）、CFTC 期货与 TFF 机构持仓、CBOE VIX/SKEW、FINRA 每日卖空成交量、SEC EDGAR Form 4 内部人交易、期权链、Hyperliquid 资金费率、DeFiLlama 稳定币流向、Vast.ai/Akash H100 GPU 现货租金及中国宏观/A 股资金流与两融数据，提供标准化 Signal Cards、Python CLI 与 AI Agent Skill（Claude Code/Cursor/OpenClaw）。[在线体验](https://oracle.komako.me)
 * [FinHot](https://finhot.wangdada8208.xyz/) - 中英双语财经新闻与市场情报 API，聚焦中国及全球宏观/市场热点聚类、事件时间线和日报/周报，不提供行情报价；匿名只读 REST、RSS 与远程 MCP，免费无需 API Key。[GitHub](https://github.com/wangdada8208/finhot-mcp) | [文档](https://finhot.wangdada8208.xyz/en/agent) | [OpenAPI](https://finhot.wangdada8208.xyz/openapi-v1.json)
 
 ## 数据库
@@ -146,6 +147,7 @@
 * [IB API | Interactive Brokers](https://www.interactivebrokers.com.hk/cn/index.php?f=5234&ns=T) - 盈透证券的交易API
 * [FutunnOpen/py-futu-api](https://github.com/FutunnOpen/py-futu-api) - 富途量化平台 API（原 futuquant）
 * [Siebly](https://siebly.io/) - 开源 JavaScript/TypeScript 加密货币交易所 SDK（MIT），覆盖 Binance、Bybit、OKX、Gate、Bitget、KuCoin、Coinbase、Kraken、HTX 和 Hyperliquid 的 REST 与 WebSocket API。[文档](https://sieblyio.github.io/docs/) | [GitHub](https://github.com/sieblyio)
+* [ThsFund-Skill](https://github.com/Hithink-Tech-Org/ThsFund-Skill) - 同花顺爱基金官方开源场外基金交易 Agent Skill & Python CLI（支持持仓查询、钱包 0 折申购、赎回与撤单，含人工二次确认与 7 天赎回费风控）
 
 
 ## 编程
@@ -208,6 +210,7 @@
 * [QuantLibAAD](https://github.com/auto-differentiation/QuantLibAAD) - QuantLib 与 XAD 自动微分结合，一次伴随计算得到全部风险敏感度
 * [libtrading/libtrading: Libtrading, an ultra low-latency trading connectivity library for C and C++.](https://github.com/libtrading/libtrading)
 * [NexusFix](https://github.com/SilverstreamsAI/NexusFix) - C++23 高性能 FIX 协议引擎，零拷贝解析 + SIMD 加速，解析 ExecutionReport ~246ns（QuickFIX ~730ns）
+* [raikiri](https://github.com/TeachPenguinsFly/raikiri) - C++23 开源加密货币交易框架：一个接口接入 43 家交易所的行情（现货、永续、期权），通过共享内存读取，支持模拟盘交易，附带合并订单簿的 Web 终端
 
 ### Julia
 #### 教程
