@@ -135,6 +135,7 @@
 * [SmartMoney-Cub](https://github.com/myc0576/SmartMoney-Cub) - 本地优先的只读交易日志与复盘工具，冻结时点运行记录与证据包，支持确定性重放和哈希校验，附 240 例离线金融评测（`finance-jev-v1`）。只读边界（`READ_ONLY_NO_ORDER_NO_CANCEL_NO_TRADE`）：不选股、不下单、不撤单、不执行交易、不提供投资建议。
 * [LumiBot](https://github.com/Lumiwealth/lumibot) - 开源 Python 回测与实盘交易框架，同一份策略代码可用于回测和实盘，内置 AI Agent 运行时，支持 Alpaca、Interactive Brokers、Tradier、Schwab 等 12 家券商，覆盖股票、期权、期货、外汇、加密货币和预测市场
 * [Blave Agent](https://github.com/Blave-TW/blave-agent) - 开源（Apache-2.0）macOS 桌面量化工作台：接入自己的 Claude Code 或 Codex，由 agent 编写策略、回测并可实盘运行；回测默认做蒙特卡洛置换检验（MCPT），并有参数平台扫描与 walk-forward；支持 Binance、OKX、BingX、Gate.io、Bybit 与模拟交易，桌面版免费使用 TWSE/TPEx 台股日线与 Binance/BingX 公开 K 线
+* [Quant Agent Reality Bench](https://github.com/madonamero8-ship-it/learnai-quant-agent-reality-bench) - 开源（MIT）LLM 交易与预测市场 Agent 实证评测基准、确定性多智能体风控护栏框架及离线蒙特卡洛模拟器（`seed=2026`，纯 NumPy 无需 API Key）：覆盖 S&P 500、沙特 Tadawul、迪拜 DFM、埃及 EGX30 与 Polymarket，包含手续费/滑点/前视偏差检验与阿拉伯语/英语财报披露 Token-Tax 成本分析；仅供研究与模拟评估，不提供实盘自动下单。
 
 ## 交易API
 * [上海期货信息技术有限公司CTP API](http://www.sfit.com.cn/5_2_DocumentDown.htm) - 期货交易所提供的API
