@@ -64,6 +64,7 @@
 * [PinnFeed](https://pinnfeed.io/?utm_source=github.com&utm_medium=referral&utm_campaign=directory-202611) - 实时 Pinnacle 赔率 API：通过 WebSocket 推送标准化的赛前与滚球赔率变动，也可用 REST 轮询；提供去水公平赔率（fair、fairProb、margin）和收盘线历史，覆盖独赢/1X2、让球和大小球，以及托管 MCP 服务器。提供免费套餐（REST，延迟 30 秒），付费套餐 $49/月起，WebSocket 套餐有 3 天试用。[文档](https://pinnfeed.io/docs) | [MCP](https://github.com/pinnfeed/pinnfeed-mcp)
 * [AssetFeed](https://assetfeed.com/mcp?utm_source=thuquant-awesome-quant&utm_medium=listing) - 提供加密货币和股票市场数据的远程托管 MCP 服务器，可用 OAuth 登录或 API Key 接入；另有金融帖子分类 API，返回内容类型、推广类型、资产类别、事件类型、方向和实体。[分类 API](https://assetfeed.com/models/classifier/api?utm_source=thuquant-awesome-quant&utm_medium=listing) | [GitHub](https://github.com/assetfeed/assetfeed-mcp)
 * [Digital Oracle](https://github.com/komako-workshop/digital-oracle) - 开源跨市场金融信号与预测市场数据源库（MIT，纯 Python 标准库，全部 24 路免费零 API Key）：覆盖 Polymarket/Kalshi 赔率及历史价格、FRED 信用利差与通胀预期、美债曲线与拍卖、NY Fed 流动性（SOFR/ON RRP/SRF）、CFTC 期货与 TFF 机构持仓、CBOE VIX/SKEW、FINRA 每日卖空成交量、SEC EDGAR Form 4 内部人交易、期权链、Hyperliquid 资金费率、DeFiLlama 稳定币流向、Vast.ai/Akash H100 GPU 现货租金及中国宏观/A 股资金流与两融数据，提供标准化 Signal Cards、Python CLI 与 AI Agent Skill（Claude Code/Cursor/OpenClaw）。[在线体验](https://oracle.komako.me)
+* [AlphAI](https://alphai.io/developers) - 美股财经新闻 API 和 MCP 服务器。每条新闻入库时按股票代码给出影响分析、分类和 1–10 相关性评分，另有 SEC Form 4 内部人交易和 8-K 公告。免费套餐每分钟 20 次、每天 100 次，无需信用卡。
 
 ## 数据库
 
