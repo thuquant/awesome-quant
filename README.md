@@ -266,7 +266,7 @@
 * 优矿量化实验室  - 微信公众号
 * Ricequant   - 微信公众号
 * 鲁明量化全视角 - 微信公众号
-* [AI 投研家园](https://ai.researches.cn) - 全市场最大的金融投研 Skill 仓库（526 个体系内 Skill）与配套微信公众号「AI 投研家园」。
+* [AI 投研家园](https://ai.researches.cn) - 全市场最大的金融投研 Skill 仓库（520+ 个体系内 Skill（持续增长））与配套微信公众号「AI 投研家园」。
 
 
 ## 政策
