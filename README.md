@@ -64,6 +64,7 @@
 * [PinnFeed](https://pinnfeed.io/?utm_source=github.com&utm_medium=referral&utm_campaign=directory-202611) - 实时 Pinnacle 赔率 API：通过 WebSocket 推送标准化的赛前与滚球赔率变动，也可用 REST 轮询；提供去水公平赔率（fair、fairProb、margin）和收盘线历史，覆盖独赢/1X2、让球和大小球，以及托管 MCP 服务器。提供免费套餐（REST，延迟 30 秒），付费套餐 $49/月起，WebSocket 套餐有 3 天试用。[文档](https://pinnfeed.io/docs) | [MCP](https://github.com/pinnfeed/pinnfeed-mcp)
 * [AssetFeed](https://assetfeed.com/mcp?utm_source=thuquant-awesome-quant&utm_medium=listing) - 提供加密货币和股票市场数据的远程托管 MCP 服务器，可用 OAuth 登录或 API Key 接入；另有金融帖子分类 API，返回内容类型、推广类型、资产类别、事件类型、方向和实体。[分类 API](https://assetfeed.com/models/classifier/api?utm_source=thuquant-awesome-quant&utm_medium=listing) | [GitHub](https://github.com/assetfeed/assetfeed-mcp)
 * [Digital Oracle](https://github.com/komako-workshop/digital-oracle) - 开源跨市场金融信号与预测市场数据源库（MIT，纯 Python 标准库，全部 24 路免费零 API Key）：覆盖 Polymarket/Kalshi 赔率及历史价格、FRED 信用利差与通胀预期、美债曲线与拍卖、NY Fed 流动性（SOFR/ON RRP/SRF）、CFTC 期货与 TFF 机构持仓、CBOE VIX/SKEW、FINRA 每日卖空成交量、SEC EDGAR Form 4 内部人交易、期权链、Hyperliquid 资金费率、DeFiLlama 稳定币流向、Vast.ai/Akash H100 GPU 现货租金及中国宏观/A 股资金流与两融数据，提供标准化 Signal Cards、Python CLI 与 AI Agent Skill（Claude Code/Cursor/OpenClaw）。[在线体验](https://oracle.komako.me)
+* [DexPaprika](https://dexpaprika.com/) - 链上 DEX 数据 REST API：覆盖 30 多条链的流动性池、代币价格、交易和 OHLCV 数据，另有 SSE 价格推送和托管 MCP 服务器（`https://mcp.dexpaprika.com/streamable-http`）。免费额度无需 API Key，注册免费 Key 可提高限额，另有付费套餐。[文档](https://docs.dexpaprika.com) | [MCP](https://github.com/coinpaprika/dexpaprika-mcp)
 * [CoinPaprika](https://coinpaprika.com/api/) - 加密货币行情数据 API：12,000 多种加密货币的价格、行情、市值、交易所、交易对和历史 OHLCV；提供免费套餐和付费套餐，另有托管 MCP 服务器（`https://mcp.coinpaprika.com/streamable-http`，无需 API Key）。[文档](https://docs.coinpaprika.com) | [MCP](https://github.com/coinpaprika/coinpaprika-mcp)
 
 ## 数据库
@@ -97,6 +98,7 @@
 * [Wave Radar](https://waveradar.us) - 美股、A股、港股研究工作台，全市场扫描 75 个技术信号并给出每个信号在7000多只股票上的历史胜率，附期权 Gamma 敞口、合理估值和 13F 数据；有永久免费账号，只做研究，不提供交易执行
 * [Kandle](https://github.com/Kernel-Hunter/kandle) - 开源（MIT）的浏览器看盘与策略回测工具，支持加密货币、股票和外汇：36 个指标、画线工具、自带脚本语言写指标和策略、回测报告（净利润、最大回撤、胜率、权益曲线和交易列表）、提醒、K 线回放和多图布局；附带 MCP 服务器，可让 Claude Code、Codex 等 AI 智能体读取图表、添加指标和运行脚本。[在线使用](https://kernel-hunter.github.io/kandle/)
 * [镜思 Prismind](https://github.com/FelixZhang028/Prismind) - 开源 A 股数据研究工作台（Vue 3 + FastAPI）：AI 研究员的每条结论都标出依据的本地数据，可以逐条核对；一句话或填表就能生成规则策略，条件选股的结果一键回测；回测按真实税费、佣金、滑点和分红送转记账，附可信度审计和逐笔成交核查；全市场数据每个交易日自动更新。可以自己部署，也可以在线免费使用：https://getprismind.com
+* [QuantDinger](https://github.com/OpenByteInc/QuantDinger) - 可自托管的开源 Python 量化交易平台，支持多市场因子研究、策略回测、模拟与实盘交易，可通过 MCP 或命令行对比多组参数的回测结果。
 
 ## 策略
 * [JoinQuant聚宽: 量化学习资料、经典交易策略、Python入门 - 雪球](https://xueqiu.com/8287840120/65009358)
