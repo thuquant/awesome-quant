@@ -178,7 +178,6 @@
 * [twosigma/flint: A Time Series Library for Apache Spark](https://github.com/twosigma/flint) - Apache Spark上的时间序列库
 * [PyFlux](https://github.com/RJT1990/pyflux) - Python 的时间序列建模(频率派和贝叶斯)
 * [QuantMCP OSS](https://github.com/233333hi/quantmcp-oss) - 纯Python标准库只读量化数学MCP服务（VaR/CVaR、Sharpe/Sortino、Fractional Kelly对数增长与期现基差）
-* [PolyArb OSS](https://github.com/233333hi/polyarb-oss) - 纯Python标准库只读预测市场套利与校准数学库（跨盘口YES/NO套利、NegRisk求和检验、Half-Kelly与Brier分解）
 
 ### R
 
