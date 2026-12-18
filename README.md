@@ -153,6 +153,7 @@
 * [FutunnOpen/py-futu-api](https://github.com/FutunnOpen/py-futu-api) - 富途量化平台 API（原 futuquant）
 * [Siebly](https://siebly.io/) - 开源 JavaScript/TypeScript 加密货币交易所 SDK（MIT），覆盖 Binance、Bybit、OKX、Gate、Bitget、KuCoin、Coinbase、Kraken、HTX 和 Hyperliquid 的 REST 与 WebSocket API。[文档](https://sieblyio.github.io/docs/) | [GitHub](https://github.com/sieblyio)
 * [ThsFund-Skill](https://github.com/Hithink-Tech-Org/ThsFund-Skill) - 同花顺爱基金官方开源场外基金交易 Agent Skill & Python CLI（支持持仓查询、钱包 0 折申购、赎回与撤单，含人工二次确认与 7 天赎回费风控）
+* [Nyria](https://nyria.io) - 把 TradingView、Discord、Telegram 或 Webhook 提醒转成券商订单的自动化平台，覆盖股票、期权和加密货币，支持 Alpaca、Tradier、tastytrade、Charles Schwab 等券商；模拟盘免费，实盘每月 15 美元起。
 
 
 ## 编程
