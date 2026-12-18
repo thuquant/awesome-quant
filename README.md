@@ -139,6 +139,7 @@
 * [LumiBot](https://github.com/Lumiwealth/lumibot) - 开源 Python 回测与实盘交易框架，同一份策略代码可用于回测和实盘，内置 AI Agent 运行时，支持 Alpaca、Interactive Brokers、Tradier、Schwab 等 12 家券商，覆盖股票、期权、期货、外汇、加密货币和预测市场
 * [Blave Agent](https://github.com/Blave-TW/blave-agent) - 开源（Apache-2.0）macOS 桌面量化工作台：接入自己的 Claude Code 或 Codex，由 agent 编写策略、回测并可实盘运行；回测默认做蒙特卡洛置换检验（MCPT），并有参数平台扫描与 walk-forward；支持 Binance、OKX、BingX、Gate.io、Bybit 与模拟交易，桌面版免费使用 TWSE/TPEx 台股日线与 Binance/BingX 公开 K 线
 * [QuantWave](https://github.com/lavs9/quantwave) - Rust 内核、Polars 原生的技术指标与回测库，支持 Python 和 Rust，MIT 许可。242 个指标，流式与批量计算共用同一份实现，并用属性测试比对两者输出。回测支持手续费、滑点、walk-forward 和蒙特卡洛，另含期权定价、Greeks 和隐含波动率工具。
+* [FillProof](https://github.com/withinwork/fillproof) - 开源（MIT）量化回测防作弊与执行物理审计工具（仅依赖 NumPy/Pandas，提供 CLI 与零依赖本地 MCP 服务）：支持黑盒前缀变异未来函数证明、OHLC 同柱止盈止损顺序歧义检验、滑点/延迟/部分成交机会成本与永续穿针强平压力测试、全知动态规划理论收益上界、复利流动性容量墙、OHLCV 脏数据体检及 DSR/PBO 样本外防过拟合检验；内置 TradingView/Freqtrade/VectorBT 适配与离线可复现示例，纯只读审计，不下单不接入实盘。
 
 * [daily-100-fund](https://github.com/cp3hxc/daily-100-fund) - 零第三方依赖（Python 3.9+ 标准库）的开源场外基金定投回测与实盘看板 Agent（免 API Key 拉取真实净值、3 年双基准增量回测、8 卡可视化看板与标准 `SKILL.md`）
 
