@@ -184,6 +184,7 @@
 * [fincore](https://github.com/cloudQuant/fincore) - 量化绩效与风险分析：150+ 金融指标、组合优化、蒙特卡洛模拟与业绩归因，empyrical/pyfolio/alphalens 的活跃维护后继（保持 empyrical 0.6.0 / pyfolio 0.9.6 兼容接口）
 * [twosigma/flint: A Time Series Library for Apache Spark](https://github.com/twosigma/flint) - Apache Spark上的时间序列库
 * [PyFlux](https://github.com/RJT1990/pyflux) - Python 的时间序列建模(频率派和贝叶斯)  
+* [us-stock-rs-vcp-radar](https://github.com/farapril/-us-stock-rs-vcp-radar-) - Free MIT Python screener: Mark Minervini Trend Template / VCP / Relative Strength / QQQ·SPY 200SMA regime filter（美股成长股趋势选股）
 
 ### R
 
