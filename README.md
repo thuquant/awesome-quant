@@ -141,6 +141,7 @@
 * [QuantWave](https://github.com/lavs9/quantwave) - Rust 内核、Polars 原生的技术指标与回测库，支持 Python 和 Rust，MIT 许可。242 个指标，流式与批量计算共用同一份实现，并用属性测试比对两者输出。回测支持手续费、滑点、walk-forward 和蒙特卡洛，另含期权定价、Greeks 和隐含波动率工具。
 
 * [daily-100-fund](https://github.com/cp3hxc/daily-100-fund) - 零第三方依赖（Python 3.9+ 标准库）的开源场外基金定投回测与实盘看板 Agent（免 API Key 拉取真实净值、3 年双基准增量回测、8 卡可视化看板与标准 `SKILL.md`）
+* [PhotonTest](https://github.com/photon-research/photontest) - 开源（MIT）组合回测工具，Rust 核心：多个策略和多个标的在同一个账户里运行，共用资金、交易成本和持仓限制；策略可用 Python 或 RealTest 风格脚本编写，附本地浏览器界面和 MCP 服务，支持美股、ETF、期货和加密货币的日线和日内数据
 
 ## 交易API
 * [上海期货信息技术有限公司CTP API](http://www.sfit.com.cn/5_2_DocumentDown.htm) - 期货交易所提供的API
