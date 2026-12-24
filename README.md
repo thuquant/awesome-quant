@@ -184,6 +184,7 @@
 * [fincore](https://github.com/cloudQuant/fincore) - 量化绩效与风险分析：150+ 金融指标、组合优化、蒙特卡洛模拟与业绩归因，empyrical/pyfolio/alphalens 的活跃维护后继（保持 empyrical 0.6.0 / pyfolio 0.9.6 兼容接口）
 * [twosigma/flint: A Time Series Library for Apache Spark](https://github.com/twosigma/flint) - Apache Spark上的时间序列库
 * [PyFlux](https://github.com/RJT1990/pyflux) - Python 的时间序列建模(频率派和贝叶斯)  
+* [position-size-calculator](https://github.com/FibAlgo/position-size-calculator) - 用普通浮点数计算 2,520 个常见 EURUSD 交易计划时，有 1,272 个会少算 0.01 手；本项目改用整数（BigInt）和分数精确计算手数与仓位。提供零第三方依赖的 Python 3.10+ 模块/CLI 与双击即开的离线单文件 HTML（MIT 许可），支持黄金、外汇（含交叉盘）、比特币与股指及 40+ 账户货币，券商合约规模独立保存在 `contracts.json`，附中英文界面与 3,000 组随机一致性测试。
 
 ### R
 
