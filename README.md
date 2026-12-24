@@ -264,6 +264,7 @@
 * [Ricequant量化](http://xueqiu.com/ricequant) - Ricequant量化平台的雪球账号。
 * [量化哥-优矿Uqer](http://xueqiu.com/4105947155) - 优矿Uqer量化平台的雪球账号。
 * [宽客 (Quant) - 索引 - 知乎](https://www.zhihu.com/topic/19557481)
+* [Lynx 的技术博客 · 量化与交易专栏](https://blog.lynxflow.co/categories/quant-trading/) - 中英双语量化交易、AI 工程研究与交易工具实测专栏，零付费墙，提供标准 RSS（`https://blog.lynxflow.co/index.xml`）。
 * 量化投资与机器学习 - 微信公众号
 * THU量协 - 微信公众号
 * 优矿量化实验室  - 微信公众号
