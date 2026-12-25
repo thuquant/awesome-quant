@@ -115,7 +115,6 @@
 ## 回测
 * [Zipline](https://github.com/quantopian/zipline) - 一个Python的回测框架
 * [Manifold-BT](https://github.com/manifoldbt/manifoldbt) - High-performance Rust-powered Python backtesting engine (vectorized signals + realistic fills; sweeps / walk-forward / Monte Carlo)
-* [AXIOM Risk Auditor](https://github.com/sumaiya-sintheaya/axiom-risk-auditor) - Python framework for portfolio risk simulation and statistical backtesting, including Monte Carlo, historical bootstrap, GARCH volatility models, Value at Risk, Expected Shortfall, and Kupiec and Christoffersen tests.
 * [basana](https://github.com/gbeced/basana) - pyalgotrade 作者的后续项目，异步、事件驱动的 Python 算法交易框架（pyalgotrade 已停止维护）
 * [pyalgotrade-cn](https://github.com/Yam-cn/pyalgotrade-cn) - Pyalgotrade-cn在原版pyalgotrade的基础上加入了A股历史行情回测，并整合了tushare提供实时行情。
 * [ricequant/rqalpha](https://github.com/ricequant/rqalpha) - RQalpha: Ricequant 开源的基于Python的回测引擎
@@ -142,6 +141,7 @@
 * [QuantWave](https://github.com/lavs9/quantwave) - Rust 内核、Polars 原生的技术指标与回测库，支持 Python 和 Rust，MIT 许可。242 个指标，流式与批量计算共用同一份实现，并用属性测试比对两者输出。回测支持手续费、滑点、walk-forward 和蒙特卡洛，另含期权定价、Greeks 和隐含波动率工具。
 
 * [daily-100-fund](https://github.com/cp3hxc/daily-100-fund) - 零第三方依赖（Python 3.9+ 标准库）的开源场外基金定投回测与实盘看板 Agent（免 API Key 拉取真实净值、3 年双基准增量回测、8 卡可视化看板与标准 `SKILL.md`）
+* [AXIOM Risk Auditor](https://github.com/sumaiya-sintheaya/axiom-risk-auditor) - Python framework for portfolio risk simulation and statistical backtesting, including Monte Carlo, historical bootstrap, GARCH volatility models, Value at Risk, Expected Shortfall, and Kupiec and Christoffersen tests.
 
 ## 交易API
 * [上海期货信息技术有限公司CTP API](http://www.sfit.com.cn/5_2_DocumentDown.htm) - 期货交易所提供的API
