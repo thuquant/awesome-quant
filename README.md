@@ -115,6 +115,7 @@
 ## 回测
 * [Zipline](https://github.com/quantopian/zipline) - 一个Python的回测框架
 * [Manifold-BT](https://github.com/manifoldbt/manifoldbt) - High-performance Rust-powered Python backtesting engine (vectorized signals + realistic fills; sweeps / walk-forward / Monte Carlo)
+* [AXIOM Risk Auditor](https://github.com/sumaiya-sintheaya/axiom-risk-auditor) - Python framework for portfolio risk simulation and statistical backtesting, including Monte Carlo, historical bootstrap, GARCH volatility models, Value at Risk, Expected Shortfall, and Kupiec and Christoffersen tests.
 * [basana](https://github.com/gbeced/basana) - pyalgotrade 作者的后续项目，异步、事件驱动的 Python 算法交易框架（pyalgotrade 已停止维护）
 * [pyalgotrade-cn](https://github.com/Yam-cn/pyalgotrade-cn) - Pyalgotrade-cn在原版pyalgotrade的基础上加入了A股历史行情回测，并整合了tushare提供实时行情。
 * [ricequant/rqalpha](https://github.com/ricequant/rqalpha) - RQalpha: Ricequant 开源的基于Python的回测引擎
