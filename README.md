@@ -49,7 +49,6 @@
 * [0xArchive](https://0xarchive.io/) - 提供 Hyperliquid 和 Lighter 的实时与历史市场数据 API，支持 REST 和 WebSocket。
 * [CoinNudge](https://coinnudge.site/data) - 加密货币当前研究数据，提供市场广度、资金费率和未平仓量等 JSON/CSV 数据集；免费账户可创建一个 API Key，共享每分钟 60 次请求额度，历史 Market Events 数据另行收费。
 * [tdxdata](https://github.com/ShanNing-YU/a-share-tdxdata) - 通达信 2026-09 新版行情协议 Python 客户端（pytdx 旧协议失效后的独立实现），免费提供 A 股实时快照/分时、历史K线（1min/5min/日/周/月）、五档盘口与财务数据，支持多主站并发，零依赖、MIT。[PyPI](https://pypi.org/project/tdxdata/)
-* [perp-dex-analytics-toolkit](https://github.com/sdsaw3/perp-dex-analytics-toolkit) - 零依赖开源 Python 永续合约 DEX 量化工具包（MIT），支持免 Key 查询 23 个 24/7 美股/指数/贵金属永续合约跨 16 家 DEX 资金费率价差（兼容 MCP 协议）、Imperial Solana 持仓量倍率（Legatus L1-L8）计算，以及基于 206,974 轮实盘公开数据集的百万成交成本（CPM）测算。
 * [Aperiodic](https://aperiodic.io/) - 加密货币永续合约的时点（point-in-time）市场微观结构、流动性和订单流指标（220 个指标、19 个数据集），以及原始成交、报价和衍生品数据，覆盖 Binance、OKX、Hyperliquid 等交易所的永续合约，以 parquet 格式通过 CLI、REST API 和 Python SDK 提供；预览数据无需注册，完整数据收费。[GitHub](https://github.com/aperiodic-io/cli) | [PyPI](https://pypi.org/project/aperiodic/)
 * [Equibles](https://equibles.com/) - 面向投资者和 AI Agent 的股票数据：美股 SEC 文件与 XBRL 财务数据、财报电话会议实录、内部人与国会议员交易、13F 机构持仓和做空数据，可通过 MCP 服务器（ChatGPT、Claude 等）和 REST API 获取，免费额度每天 100 次请求；网站同时提供港股、沪深北交所及欧洲、英国上市公司的收盘价、分红、财务和财报电话会议页面。[MCP](https://equibles.com/mcp)
 * [Fincept MCP](https://docs.fincept.in) - Fincept Terminal 的托管 MCP 服务器：行情报价、K 线、期权链、基本面、宏观经济数据、SEC 文件、新闻、回测、模拟交易及 15 个量化引擎（统计、预测、波动率、组合优化、衍生品定价），OAuth 登录，收费。[GitHub](https://github.com/Fincept-Corporation/fincept-mcp-docs)
@@ -67,6 +66,7 @@
 * [Digital Oracle](https://github.com/komako-workshop/digital-oracle) - 开源跨市场金融信号与预测市场数据源库（MIT，纯 Python 标准库，全部 24 路免费零 API Key）：覆盖 Polymarket/Kalshi 赔率及历史价格、FRED 信用利差与通胀预期、美债曲线与拍卖、NY Fed 流动性（SOFR/ON RRP/SRF）、CFTC 期货与 TFF 机构持仓、CBOE VIX/SKEW、FINRA 每日卖空成交量、SEC EDGAR Form 4 内部人交易、期权链、Hyperliquid 资金费率、DeFiLlama 稳定币流向、Vast.ai/Akash H100 GPU 现货租金及中国宏观/A 股资金流与两融数据，提供标准化 Signal Cards、Python CLI 与 AI Agent Skill（Claude Code/Cursor/OpenClaw）。[在线体验](https://oracle.komako.me)
 * [DexPaprika](https://dexpaprika.com/) - 链上 DEX 数据 REST API：覆盖 30 多条链的流动性池、代币价格、交易和 OHLCV 数据，另有 SSE 价格推送和托管 MCP 服务器（`https://mcp.dexpaprika.com/streamable-http`）。免费额度无需 API Key，注册免费 Key 可提高限额，另有付费套餐。[文档](https://docs.dexpaprika.com) | [MCP](https://github.com/coinpaprika/dexpaprika-mcp)
 * [CoinPaprika](https://coinpaprika.com/api/) - 加密货币行情数据 API：12,000 多种加密货币的价格、行情、市值、交易所、交易对和历史 OHLCV；提供免费套餐和付费套餐，另有托管 MCP 服务器（`https://mcp.coinpaprika.com/streamable-http`，无需 API Key）。[文档](https://docs.coinpaprika.com) | [MCP](https://github.com/coinpaprika/coinpaprika-mcp)
+* [perp-dex-analytics-toolkit](https://github.com/sdsaw3/perp-dex-analytics-toolkit) - 零依赖开源 Python 永续合约 DEX 量化工具包（MIT），支持免 Key 查询 23 个 24/7 美股/指数/贵金属永续合约跨 16 家 DEX 资金费率价差（兼容 MCP 协议）、Imperial Solana 持仓量倍率（Legatus L1-L8）计算，以及基于 206,974 轮实盘公开数据集的百万成交成本（CPM）测算。
 
 ## 数据库
 
