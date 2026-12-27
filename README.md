@@ -66,6 +66,7 @@
 * [Digital Oracle](https://github.com/komako-workshop/digital-oracle) - 开源跨市场金融信号与预测市场数据源库（MIT，纯 Python 标准库，全部 24 路免费零 API Key）：覆盖 Polymarket/Kalshi 赔率及历史价格、FRED 信用利差与通胀预期、美债曲线与拍卖、NY Fed 流动性（SOFR/ON RRP/SRF）、CFTC 期货与 TFF 机构持仓、CBOE VIX/SKEW、FINRA 每日卖空成交量、SEC EDGAR Form 4 内部人交易、期权链、Hyperliquid 资金费率、DeFiLlama 稳定币流向、Vast.ai/Akash H100 GPU 现货租金及中国宏观/A 股资金流与两融数据，提供标准化 Signal Cards、Python CLI 与 AI Agent Skill（Claude Code/Cursor/OpenClaw）。[在线体验](https://oracle.komako.me)
 * [DexPaprika](https://dexpaprika.com/) - 链上 DEX 数据 REST API：覆盖 30 多条链的流动性池、代币价格、交易和 OHLCV 数据，另有 SSE 价格推送和托管 MCP 服务器（`https://mcp.dexpaprika.com/streamable-http`）。免费额度无需 API Key，注册免费 Key 可提高限额，另有付费套餐。[文档](https://docs.dexpaprika.com) | [MCP](https://github.com/coinpaprika/dexpaprika-mcp)
 * [CoinPaprika](https://coinpaprika.com/api/) - 加密货币行情数据 API：12,000 多种加密货币的价格、行情、市值、交易所、交易对和历史 OHLCV；提供免费套餐和付费套餐，另有托管 MCP 服务器（`https://mcp.coinpaprika.com/streamable-http`，无需 API Key）。[文档](https://docs.coinpaprika.com) | [MCP](https://github.com/coinpaprika/coinpaprika-mcp)
+* [Analogues MCP](https://analogues.com/ai-connector/) - 免费只读美股期权与市场研究远程 MCP 服务器（Streamable HTTP：`https://analogues.com/app/api/mcp/public`，官方 MCP Registry 名称 `com.analogues/market-research`）。无需 API Key，提供 4 个只读工具，覆盖 158 只美股与 ETF（含 SPX）的延迟收盘市场状态、做市商 Gamma、Max Pain 与隐含波动率快照；网站另提供 11 个免登录期权与波动率计算器及 CFTC COT、13F、Form 4 内部人交易等公开页面。仅供研究与教育，不提供投资建议或交易执行。[免费工具](https://analogues.com/tools/) | [Glama](https://glama.ai/mcp/connectors/com.analogues/market-research)
 
 ## 数据库
 
