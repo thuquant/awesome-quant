@@ -111,6 +111,7 @@
 
 ### 因子研究
 * [JQ Factor Lab](https://github.com/GSX-Eis/jq-factor-lab) - Python/DuckDB 本地因子研究工具，提供日频横截面评估、独立任务输出目录和 JSON 摘要，附合成 CSV 示例；Apache-2.0，早期源码预览，非完整交易回测系统。
+* [AgonAlpha](https://github.com/AutoResearch-Factory/AgonAlpha) - 用 LLM 多 agent 方法自动挖掘因子（alpha）的开源系统（MIT，[论文](https://arxiv.org/abs/2608.11250)）。在 WorldQuant BRAIN 上提交的 60 次中，拿到了 17 个 SPECTACULAR，Fitness 最高 9.50，Sharpe 最高 3.48。
 
 ## 回测
 * [Zipline](https://github.com/quantopian/zipline) - 一个Python的回测框架
