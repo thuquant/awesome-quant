@@ -114,6 +114,7 @@
 * [AgonAlpha](https://github.com/AutoResearch-Factory/AgonAlpha) - 用 LLM 多 agent 方法自动挖掘因子（alpha）的开源系统（MIT，[论文](https://arxiv.org/abs/2608.11250)）。在 WorldQuant BRAIN 上提交的 60 次中，拿到了 17 个 SPECTACULAR，Fitness 最高 9.50，Sharpe 最高 3.48。
 
 ## 回测
+* [OpenBacktesting](https://github.com/lucidcog/openbacktesting) - Python 单资产历史回测框架，支持逐根 K 线策略、技术指标、交易与权益统计，以及网格或 SAMBO 参数优化。
 * [Zipline](https://github.com/quantopian/zipline) - 一个Python的回测框架
 * [Manifold-BT](https://github.com/manifoldbt/manifoldbt) - High-performance Rust-powered Python backtesting engine (vectorized signals + realistic fills; sweeps / walk-forward / Monte Carlo)
 * [basana](https://github.com/gbeced/basana) - pyalgotrade 作者的后续项目，异步、事件驱动的 Python 算法交易框架（pyalgotrade 已停止维护）
