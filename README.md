@@ -97,6 +97,7 @@
 * [backtrader_web](https://github.com/cloudQuant/backtrader_web) - 基于 Vue 3 + FastAPI 的开源量化研究与交易平台（AI for Investor）：策略研究、AI 策略生成、回测、模拟盘、实盘执行与行情数据管理一体化
 * [Wave Radar](https://waveradar.us) - 美股、A股、港股研究工作台，全市场扫描 75 个技术信号并给出每个信号在7000多只股票上的历史胜率，附期权 Gamma 敞口、合理估值和 13F 数据；有永久免费账号，只做研究，不提供交易执行
 * [Kandle](https://github.com/Kernel-Hunter/kandle) - 开源（MIT）的浏览器看盘与策略回测工具，支持加密货币、股票和外汇：36 个指标、画线工具、自带脚本语言写指标和策略、回测报告（净利润、最大回撤、胜率、权益曲线和交易列表）、提醒、K 线回放和多图布局；附带 MCP 服务器，可让 Claude Code、Codex 等 AI 智能体读取图表、添加指标和运行脚本。[在线使用](https://kernel-hunter.github.io/kandle/)
+* [crypto-quant-calculators](https://github.com/StaRKCrypto/crypto-quant-calculators) - 零依赖的 JavaScript/Python 加密货币量化计算库（MIT 开源），涵盖永续合约强平价与仓位计算、资金费率 APR、杠杆盈亏、Polymarket Kelly 下注规模、无常损失等，并提供对应的免费在线计算器 [tools.stark-bot.com](https://tools.stark-bot.com)
 * [镜思 Prismind](https://github.com/FelixZhang028/Prismind) - 开源 A 股数据研究工作台（Vue 3 + FastAPI）：AI 研究员的每条结论都标出依据的本地数据，可以逐条核对；一句话或填表就能生成规则策略，条件选股的结果一键回测；回测按真实税费、佣金、滑点和分红送转记账，附可信度审计和逐笔成交核查；全市场数据每个交易日自动更新。可以自己部署，也可以在线免费使用：https://getprismind.com
 * [QuantDinger](https://github.com/OpenByteInc/QuantDinger) - 可自托管的开源 Python 量化交易平台，支持多市场因子研究、策略回测、模拟与实盘交易，可通过 MCP 或命令行对比多组参数的回测结果。
 
