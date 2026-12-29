@@ -94,7 +94,6 @@
 * [godzilla.dev](https://godzilla.dev/) - 一个开源的 C++/Python 量化交易基础设施，用于自托管的加密货币资金费率套利与做市，具备超低延迟架构，并支持企业级私有化部署
 * [KLinePic 交易复盘图工具](https://klinepic.com/use-cases/a-share-trade-review-chart) - 将券商交割单、同花顺成交流水、交易所成交记录或回测成交数据生成带真实买卖点标注的 K 线复盘图，支持 A 股、美股、加密货币、期货和 Agent API 批量出图；仅用于复盘可视化，不提供交易信号
 * [Algorier](https://algorier.com) - 用自然语言描述交易思路（vibe trading），自动生成策略代码并完成回测与前向测试，可部署到自己的交易账户（支持外汇、加密货币、贵金属、指数、差价合约与股票，接入 15 家券商）；也可在 AlgoNetwork 策略市场出售，买方可运行策略但看不到其内部逻辑
-* [backtrader_web](https://github.com/cloudQuant/backtrader_web) - 基于 Vue 3 + FastAPI 的开源量化研究与交易平台（AI for Investor）：策略研究、AI 策略生成、回测、模拟盘、实盘执行与行情数据管理一体化
 * [Wave Radar](https://waveradar.us) - 美股、A股、港股研究工作台，全市场扫描 75 个技术信号并给出每个信号在7000多只股票上的历史胜率，附期权 Gamma 敞口、合理估值和 13F 数据；有永久免费账号，只做研究，不提供交易执行
 * [Kandle](https://github.com/Kernel-Hunter/kandle) - 开源（MIT）的浏览器看盘与策略回测工具，支持加密货币、股票和外汇：36 个指标、画线工具、自带脚本语言写指标和策略、回测报告（净利润、最大回撤、胜率、权益曲线和交易列表）、提醒、K 线回放和多图布局；附带 MCP 服务器，可让 Claude Code、Codex 等 AI 智能体读取图表、添加指标和运行脚本。[在线使用](https://kernel-hunter.github.io/kandle/)
 * [镜思 Prismind](https://github.com/FelixZhang028/Prismind) - 开源 A 股数据研究工作台（Vue 3 + FastAPI）：AI 研究员的每条结论都标出依据的本地数据，可以逐条核对；一句话或填表就能生成规则策略，条件选股的结果一键回测；回测按真实税费、佣金、滑点和分红送转记账，附可信度审计和逐笔成交核查；全市场数据每个交易日自动更新。可以自己部署，也可以在线免费使用：https://getprismind.com
@@ -129,7 +128,6 @@
 * [finclaw](https://github.com/NeuZhou/stratevo) - AI驱动的量化交易引擎，484个内置alpha因子，遗传算法策略进化，walk-forward回测和模拟交易
 * [TraderHarness](https://github.com/HephaestLab/TraderHarness) - 抗数据污染的A股LLM交易Agent回测环境：全出口时点掩码、日期/公司确定性匿名化、分钟级渐进撮合、指纹回放与全保真轨迹导出（SFT数据合成）
 * [dsh-quant](https://github.com/pengpengyi92/dsh-quant) - Agent-native 量化研究工具箱（DeepSeek Harness 插件）：46 工具 · 6 域（数据/因子/ML/风控/执行），免费行情三市场（加密/A股/美股）+ 渠道知识库 + 多标的并行研究流水线；npm 安装，215 测试，60+ 次自动发布
-* [backtrader (cloudQuant fork)](https://github.com/cloudQuant/backtrader) - 活跃维护的高性能 Python 回测与实盘框架，比上游快 45%+，3,200+ 测试（含 1,271 个策略回归测试），50+ 内置指标，附带 AI 原生工具链（MCP server、agent skills、agent 运行时与 Web 平台）
 * [oracle3](https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent) - 预测市场（Kalshi、Polymarket、Solana）量化交易引擎：相关事件合约之间扣除手续费后的无套利检查、协整与领先滞后统计套利、回测回放与实盘/模拟交易，并提供供 AI Agent 调用的 MCP 服务
 * [Optra](https://github.com/DuFanYin/optra) - 期权交易系统：C++23 事件驱动引擎，回测和 IB 实盘用同一份策略代码，附定价、波动率和风险研究工具
 * [futu_algo](https://github.com/billpwchan/futu_algo) - 基于富途 OpenAPI 的港股量化交易系统：通达信算法的指标，按整手、成交日适用印花税和港交所价位表计算的回测，与回测共用策略代码、逐笔一致的模拟盘，附网页控制台
