@@ -99,6 +99,7 @@
 * [Kandle](https://github.com/Kernel-Hunter/kandle) - 开源（MIT）的浏览器看盘与策略回测工具，支持加密货币、股票和外汇：36 个指标、画线工具、自带脚本语言写指标和策略、回测报告（净利润、最大回撤、胜率、权益曲线和交易列表）、提醒、K 线回放和多图布局；附带 MCP 服务器，可让 Claude Code、Codex 等 AI 智能体读取图表、添加指标和运行脚本。[在线使用](https://kernel-hunter.github.io/kandle/)
 * [镜思 Prismind](https://github.com/FelixZhang028/Prismind) - 开源 A 股数据研究工作台（Vue 3 + FastAPI）：AI 研究员的每条结论都标出依据的本地数据，可以逐条核对；一句话或填表就能生成规则策略，条件选股的结果一键回测；回测按真实税费、佣金、滑点和分红送转记账，附可信度审计和逐笔成交核查；全市场数据每个交易日自动更新。可以自己部署，也可以在线免费使用：https://getprismind.com
 * [QuantDinger](https://github.com/OpenByteInc/QuantDinger) - 可自托管的开源 Python 量化交易平台，支持多市场因子研究、策略回测、模拟与实盘交易，可通过 MCP 或命令行对比多组参数的回测结果。
+* [OpenGrid](https://opengrid.us) - 非托管的 Solana 网格交易平台，网格订单通过 Jupiter 聚合器路由，私钥保留在用户自己的 AWS Policy Signer 中；提供免费的 Solana 模拟盘网格交易（https://opengrid.us/paper-trading）和免费的 Solana devnet 模拟杠杆（最高 500x，https://opengrid.us/paper-leverage），并提供托管 MCP 服务器（https://mcp.opengrid.us/mcp）供 AI 智能体接入。[文档](https://docs.opengrid.us/) | [GitHub](https://github.com/aidenrichtwitter-glitch/solana-jupiter-grid-bot)
 
 ## 策略
 * [JoinQuant聚宽: 量化学习资料、经典交易策略、Python入门 - 雪球](https://xueqiu.com/8287840120/65009358)
