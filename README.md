@@ -66,6 +66,7 @@
 * [Digital Oracle](https://github.com/komako-workshop/digital-oracle) - 开源跨市场金融信号与预测市场数据源库（MIT，纯 Python 标准库，全部 24 路免费零 API Key）：覆盖 Polymarket/Kalshi 赔率及历史价格、FRED 信用利差与通胀预期、美债曲线与拍卖、NY Fed 流动性（SOFR/ON RRP/SRF）、CFTC 期货与 TFF 机构持仓、CBOE VIX/SKEW、FINRA 每日卖空成交量、SEC EDGAR Form 4 内部人交易、期权链、Hyperliquid 资金费率、DeFiLlama 稳定币流向、Vast.ai/Akash H100 GPU 现货租金及中国宏观/A 股资金流与两融数据，提供标准化 Signal Cards、Python CLI 与 AI Agent Skill（Claude Code/Cursor/OpenClaw）。[在线体验](https://oracle.komako.me)
 * [DexPaprika](https://dexpaprika.com/) - 链上 DEX 数据 REST API：覆盖 30 多条链的流动性池、代币价格、交易和 OHLCV 数据，另有 SSE 价格推送和托管 MCP 服务器（`https://mcp.dexpaprika.com/streamable-http`）。免费额度无需 API Key，注册免费 Key 可提高限额，另有付费套餐。[文档](https://docs.dexpaprika.com) | [MCP](https://github.com/coinpaprika/dexpaprika-mcp)
 * [CoinPaprika](https://coinpaprika.com/api/) - 加密货币行情数据 API：12,000 多种加密货币的价格、行情、市值、交易所、交易对和历史 OHLCV；提供免费套餐和付费套餐，另有托管 MCP 服务器（`https://mcp.coinpaprika.com/streamable-http`，无需 API Key）。[文档](https://docs.coinpaprika.com) | [MCP](https://github.com/coinpaprika/coinpaprika-mcp)
+* [NewCoinLab](https://newcoinlab.org) - 加密货币事件驱动量化数据与回测看板，覆盖 Binance、OKX、Bybit、Bitget 过去 2 年永续合约新币上线前 168H 统计基准 与盘中 1H 实时止盈止损回测（未计滑点、资金费率及），以及未来 30 天代币解锁的六大 CEX（含 Coinbase、Upbit）真实现货吸收天数与 7 天临近解锁异动监控；完全免费、无需注册（站内含可选交易所返佣链接以维持服务器运行）。[方法论文档](https://newcoinlab.org/zh-cn/wiki)
 
 ## 数据库
 
